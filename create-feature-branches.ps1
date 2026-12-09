@@ -1,4 +1,10 @@
 
+
+param(
+    [string]$heading_one,
+    [string]$heading_two
+)
+
 # ==========================================
 # VARIABLES - ONLY CHANGE THESE TWO
 # ==========================================
