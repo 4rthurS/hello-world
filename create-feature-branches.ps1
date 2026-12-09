@@ -3,8 +3,8 @@
 # VARIABLES - ONLY CHANGE THESE TWO
 # ==========================================
 
-$heading_one = "Frog"
-$heading_two = "Fish"
+$heading_one = "Lion"
+$heading_two = "Tiger"
 
 
 # ==========================================
