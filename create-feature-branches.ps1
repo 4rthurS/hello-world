@@ -5,13 +5,6 @@ param(
     [string]$heading_two
 )
 
-# ==========================================
-# VARIABLES - ONLY CHANGE THESE TWO
-# ==========================================
-
-$heading_one = "Cheese"
-$heading_two = "Steak"
-
 
 # ==========================================
 # AUTOMATIC VARIABLES
